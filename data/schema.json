@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["repo", "category", "description_en", "stars", "license", "html", "model_scope"],
+  "properties": {
+    "repo": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"},
+    "category": {"enum": ["Prompts & Skills", "Prompt Libraries", "Workflows & Story Production", "Creator Tools"]},
+    "description_en": {"type": "string", "minLength": 8},
+    "stars": {"type": "string", "pattern": "^[0-9]+$"},
+    "license": {"type": "string"},
+    "html": {"type": "string", "pattern": "^https://github\\.com/"},
+    "model_scope": {"type": "string", "minLength": 8}
+  }
+}
